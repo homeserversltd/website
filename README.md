@@ -1,3 +1,11 @@
+> [!NOTE]
+> **Founders Edition (Legacy) — Superseded by Sovereign 3**
+>
+> This repository is part of the original **HOMESERVER Founders Edition** stack and has been superseded by **Sovereign 3**.
+>
+> **Current Sovereign 3 replacement:** [Coronatio](https://github.com/HOMESERVERSLTD/coronatio) — the Rust front-door portal for Sovereign 3.
+> Learn more at **[arpaservers.com](https://arpaservers.com)**.
+
 # HOMESERVER - Your Personal Digital Fortress
 
 Ever wanted to own your entire digital life instead of renting it from Big Tech? HOMESERVER is your personal datacenter that fits in your house. It's like having your own Netflix, Spotify, Google Drive, and GitHub all running on your own hardware - no monthly subscriptions, no data mining, no corporate surveillance.

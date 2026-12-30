@@ -477,14 +477,6 @@ Each module includes comprehensive test coverage:
 python -m pytest utils/test_*.py
 ```
 
-### Integration Testing
-Full deployment testing pipeline:
-```bash
-cd /home/anon/git/serverGenesis/initialization/flask/inject
-sudo rsync -av --delete ./ /mnt/temp/
-sshpass -p '2312' ssh anon@192.168.123.1 'cd /var/www/homeserver && npm run build && systemctl restart gunicorn.service'
-```
-
 ### Validation Commands
 ```bash
 # Validate all premium tabs
